@@ -2,7 +2,7 @@
   <img src="images/pizza_sales_analytics_dashboard.png" width="800">
 </p>
 
-<h1 align="center">🍕 Pizza Sales Analytics Dashboard</h1>
+<h1 align="center">Pizza Sales Analysis Dashboard</h1>
 
 <p align="center">
   <strong>A Business Intelligence Dashboard for Analyzing Pizza Sales Performance, Customer Preferences, and Menu Optimization.</strong>
@@ -10,15 +10,15 @@
 
 ---
 
-## 📖 Overview
+## Overview
 
-The **Pizza Sales Analytics Dashboard** is a Power BI project designed to transform raw transactional data into meaningful business insights. The dashboard enables stakeholders to monitor sales performance, understand customer purchasing behavior, identify high-performing products, and discover opportunities for menu optimization.
+The **Pizza Sales Analysis Dashboard** is a Power BI project designed to transform raw transactional data into meaningful business insights. The dashboard enables stakeholders to monitor sales performance, understand customer purchasing behavior, identify high-performing products, and discover opportunities for menu optimization.
 
 The report follows a business-driven approach where every visualization is designed to answer a specific operational or strategic question.
 
 ---
 
-## 🎯 Objectives
+## Objectives
 
 ### Pizza Sales Overview
 
@@ -47,7 +47,7 @@ The report follows a business-driven approach where every visualization is desig
 
 ---
 
-## 📅 Data Scope
+## Data Scope
 
 | Attribute        | Details                      |
 | ---------------- | ---------------------------- |
@@ -58,7 +58,7 @@ The report follows a business-driven approach where every visualization is desig
 
 ---
 
-## 🗂 Dataset
+## Dataset
 
 The project consists of four related tables used to model the complete pizza ordering process.
 
@@ -100,7 +100,7 @@ The project consists of four related tables used to model the complete pizza ord
 
 ---
 
-## 📏 Metrics
+## Metrics
 
 The dashboard uses DAX measures to calculate business KPIs.
 
@@ -114,9 +114,9 @@ The dashboard uses DAX measures to calculate business KPIs.
 
 ---
 
-## 📊 Dashboard Views
+## Dashboard Views
 
-### 1️⃣ Pizza Sales Overview
+### Pizza Sales Overview
 
 Provides a high-level summary of sales performance and customer purchasing activity.
 
@@ -129,7 +129,7 @@ Provides a high-level summary of sales performance and customer purchasing activ
 
 ---
 
-### 2️⃣ Product Performance Analysis
+### Product Performance Analysis
 
 Focuses on customer preferences and product popularity.
 
@@ -142,7 +142,7 @@ Focuses on customer preferences and product popularity.
 
 ---
 
-### 3️⃣ Menu Optimization
+### Menu Optimization
 
 Provides strategic insights for menu improvement and promotional planning.
 
@@ -154,7 +154,7 @@ Provides strategic insights for menu improvement and promotional planning.
 
 ---
 
-## ⚙️ Development Process
+## Development Process
 
 The dashboard was developed following a structured Business Intelligence workflow.
 
@@ -168,7 +168,7 @@ The dashboard was developed following a structured Business Intelligence workflo
 
 ---
 
-## 🔍 Custom Tooltip
+## Tooltip
 
 A dedicated tooltip page was developed to provide additional context without overcrowding the report pages.
 
@@ -188,7 +188,7 @@ This feature enables users to access detailed pizza-level insights while remaini
 
 ---
 
-## 🛠 Technologies Used
+## Technologies Used
 
 | Technology       | Purpose                           |
 | ---------------- | --------------------------------- |
@@ -200,7 +200,7 @@ This feature enables users to access detailed pizza-level insights while remaini
 
 ---
 
-## 📄 Key Insights Delivered
+## Key Insights Delivered
 
 * Sales performance trends throughout the reporting period
 * Revenue contribution by pizza category and size
@@ -213,7 +213,7 @@ This feature enables users to access detailed pizza-level insights while remaini
 
 ---
 
-## 📷 Dashboard Preview
+## Dashboard Preview
 
 <p align="center">
   <img src="images/overview_page.png" width="800">
